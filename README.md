@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0200-number-of-islands) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2540-minimum-common-value](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/2540-minimum-common-value) |
 | [3483-unique-3-digit-even-numbers](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3483-unique-3-digit-even-numbers) |
 ## Recursion

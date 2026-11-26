@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0200-number-of-islands) |
+| [0977-squares-of-a-sorted-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0977-squares-of-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2540-minimum-common-value](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/2540-minimum-common-value) |
@@ -50,12 +51,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0015-3sum) |
 | [0189-rotate-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0189-rotate-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0977-squares-of-a-sorted-array) |
 | [2540-minimum-common-value](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/2540-minimum-common-value) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0169-majority-element) |
+| [0977-squares-of-a-sorted-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0977-squares-of-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Binary Search
 |  |

@@ -3,11 +3,12 @@ class Solution {
         long i=0;
         long j=(long)Math.sqrt(c);
         while(i<=j){
-            if(i*i+j*j>c){
+            long sum = i*i+j*j;
+            if(sum >c){
                 j--;
-            }else if(i*i+j*j<c){
+            }else if(sum <c){
                 i++;
-            }else if(i*i+j*j==c){ 
+            }else if(sum ==c){ 
                 return true;
             }
         }

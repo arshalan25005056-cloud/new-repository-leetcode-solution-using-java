@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0189-rotate-array) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3870-count-commas-in-range](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3871-count-commas-in-range-ii) |
 ## Hash Table
@@ -115,4 +116,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0134-gas-station](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0134-gas-station) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3727-maximum-alternating-sum-of-squares) |
+## Simulation
+|  |
+| ------- |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3726-remove-zeros-in-decimal-representation) |
 <!---LeetCode Topics End-->

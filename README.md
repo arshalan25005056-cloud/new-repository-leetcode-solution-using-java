@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0189-rotate-array) |
 | [0633-sum-of-square-numbers](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0633-sum-of-square-numbers) |
+| [1925-count-square-sum-triples](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/1925-count-square-sum-triples) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3870-count-commas-in-range](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3870-count-commas-in-range) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [1925-count-square-sum-triples](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/1925-count-square-sum-triples) |
 | [3483-unique-3-digit-even-numbers](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3483-unique-3-digit-even-numbers) |
 ## Two Pointers
 |  |

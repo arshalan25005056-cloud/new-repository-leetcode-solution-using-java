@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0035-search-insert-position) |
 | [0078-subsets](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0078-subsets) |
+| [0134-gas-station](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0134-gas-station) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0189-rotate-array) |
@@ -107,4 +108,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0200-number-of-islands) |
+## Greedy
+|  |
+| ------- |
+| [0134-gas-station](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0134-gas-station) |
 <!---LeetCode Topics End-->

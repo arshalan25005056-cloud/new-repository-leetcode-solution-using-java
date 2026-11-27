@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0189-rotate-array) |
+| [0633-sum-of-square-numbers](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0633-sum-of-square-numbers) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3870-count-commas-in-range](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/3870-count-commas-in-range) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0015-3sum) |
 | [0189-rotate-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0189-rotate-array) |
+| [0633-sum-of-square-numbers](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0633-sum-of-square-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0977-squares-of-a-sorted-array) |
 | [2540-minimum-common-value](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/2540-minimum-common-value) |
 ## Sorting
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0633-sum-of-square-numbers](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/0633-sum-of-square-numbers) |
 | [2540-minimum-common-value](https://github.com/arshalan25005056-cloud/new-repository-leetcode-solution-using-java/tree/master/2540-minimum-common-value) |
 ## Heap (Priority Queue)
 |  |
